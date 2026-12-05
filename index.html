@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d10">
+  <title>Vampiric Media Library — Playback Test</title>
+  <style>
+    :root{color-scheme:dark;background:#100d10;color:#eadfce;font-family:Georgia,serif}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box}
+    main{width:min(100%,1000px);border:1px solid #80664f;padding:clamp(16px,3vw,32px);background:#191318;box-shadow:0 12px 48px #0009}
+    h1{letter-spacing:.12em;text-align:center;font-size:clamp(18px,3vw,28px)}
+    p{text-align:center;color:#c5b6a5}
+    video{display:block;width:100%;max-height:70vh;background:#000}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>VAMPIRIC MEDIA LIBRARY</h1>
+    <p>Playback test — the video should play inline below.</p>
+    <video controls autoplay muted loop playsinline preload="metadata">
+      <source src="./Screen%20Recording%202026-11-12%20091758.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </main>
+</body>
+</html>
